@@ -17,7 +17,7 @@
     "@rollup/plugin-terser": "^1.0.2",
     "esbuild": "^0.28.2",
     "playwright": "^1.65.1",
-    "rollup": "^4.68.2",
+    "rollup": "^4.68.9",
     "rollup-plugin-esbuild": "^6.2.1",
     "typescript": "^7.0.2"
   },
